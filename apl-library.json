@@ -1,0 +1,20 @@
+{
+  "name": "typed_settings",
+  "package": "typed-settings",
+  "version": "1.0.0",
+  "title": "مكتبة typed_settings — مكتبة typed_settings للغة APL للغة APL",
+  "description": "مكتبة typed_settings للغة APL. كلمات عربية للغة APL تلف حزمة typed_settings.",
+  "entry": "typed_settings_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typed-settings"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typed_settings"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typed_settings"
+}
