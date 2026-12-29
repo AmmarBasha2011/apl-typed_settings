@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة typed_settings للغة APL
 
 مكتبة typed_settings للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `typed_settings`.
